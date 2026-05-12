@@ -44,7 +44,7 @@
       border-radius: 50%;
       object-fit: cover;
       flex-shrink: 0;
-      filter: invert(1);
+      filter: brightness(0) invert(1);
     }
     .header-logo-text {
       font-family: 'Noto Serif JP', serif;
@@ -198,6 +198,30 @@
     }
     .btn-primary:hover { background: var(--gold-light); transform: translateY(-1px); }
     .btn-primary svg { flex-shrink: 0; }
+    .hero-tel {
+      margin-top: 20px;
+      display: flex; align-items: center; gap: 14px;
+      flex-wrap: wrap;
+    }
+    .hero-tel-label {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--gold-light);
+      letter-spacing: 0.1em;
+      white-space: nowrap;
+    }
+    .hero-tel-number {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(26px, 6vw, 40px);
+      font-weight: 600;
+      color: var(--white);
+      text-decoration: none;
+      letter-spacing: 0.06em;
+      line-height: 1;
+      transition: color 0.2s;
+    }
+    .hero-tel-number:hover { color: var(--gold-light); }
+
     .hero-scroll {
       position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%);
       display: flex; flex-direction: column; align-items: center; gap: 8px;
@@ -594,6 +618,37 @@
       color: rgba(255,255,255,0.4);
       font-size: 12px;
     }
+    .final-tel-box {
+      margin-top: 32px;
+      border: 1px solid rgba(184,151,90,0.35);
+      border-radius: 4px;
+      padding: 20px 28px;
+      display: inline-block;
+    }
+    .final-tel-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--gold-light);
+      letter-spacing: 0.1em;
+      margin-bottom: 8px;
+    }
+    .final-tel-number {
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(32px, 8vw, 52px);
+      font-weight: 600;
+      color: var(--white);
+      text-decoration: none;
+      letter-spacing: 0.06em;
+      line-height: 1;
+      transition: color 0.2s;
+    }
+    .final-tel-number:hover { color: var(--gold-light); }
+    .final-tel-note {
+      font-size: 11px;
+      color: rgba(255,255,255,0.4);
+      margin-top: 8px;
+    }
 
     /* ===== FOOTER ===== */
     footer {
@@ -762,6 +817,10 @@
         <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
     </a>
+    <div class="hero-tel">
+      <span class="hero-tel-label">お急ぎの方はお電話ください</span>
+      <a href="tel:05032016372" class="hero-tel-number">050-3201-6372</a>
+    </div>
   </div>
   <div class="hero-scroll">
     <div class="scroll-line"></div>
@@ -811,7 +870,7 @@
       <div class="vehicle-specs">
         <div class="spec-item">
           <div class="spec-label">車両種別</div>
-          <div class="spec-value">軽冷蔵冷凍車（大阪ナンバー）</div>
+          <div class="spec-value">軽冷蔵、軽冷凍車</div>
         </div>
         <div class="spec-item">
           <div class="spec-label">冷却ユニット</div>
@@ -1159,7 +1218,11 @@
     </svg>
     無料でお問い合わせ・ご相談する
   </a>
-  <p class="final-tel">※ 問い合わせフォームより受け付けています</p>
+  <div class="final-tel-box">
+    <p class="final-tel-label">お急ぎの方はこちら</p>
+    <a href="tel:05032016372" class="final-tel-number">050-3201-6372</a>
+    <p class="final-tel-note">受付時間など詳細はお問い合わせください</p>
+  </div>
 </section>
 
 <!-- FOOTER -->
